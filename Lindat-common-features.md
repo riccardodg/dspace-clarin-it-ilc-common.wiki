@@ -17,7 +17,7 @@ body {
       box-sizing: inherit;
 }
   ```
-  The application have to only adjust only to these.
+  The application have to only adjust to these.
 1. Low code duplication
   1. By using LESS we can define variables and [mixins](http://lesscss.org/features/#mixins-feature). For example `createMenu` will help generate all classes for every menu item based just on configuration
     ```.less
@@ -38,12 +38,12 @@ body {
 }
 .createMenu();
     ```
-  1. By using Gulp we can setup build process and generate exactly files we need. For example Localization is based on using [gulp-data](https://github.com/colynb/gulp-data) and YAML files with translation constants, see for example [footer.html](https://github.com/ufal/lindat-common/blob/master/src/partials/footer.html), [footer.cs.yml](https://github.com/ufal/lindat-common/blob/master/src/partials/footer.cs.yml) and [footer.en.yml](https://github.com/ufal/lindat-common/blob/master/src/partials/footer.en.yml)
+  1. By using Gulp we can setup build process and generate exactly files we need. For example localization is based on using [gulp-data](https://github.com/colynb/gulp-data) and YAML files with translation constants, see for example [footer.html](https://github.com/ufal/lindat-common/blob/master/src/partials/footer.html), [footer.cs.yml](https://github.com/ufal/lindat-common/blob/master/src/partials/footer.cs.yml) and [footer.en.yml](https://github.com/ufal/lindat-common/blob/master/src/partials/footer.en.yml)
 
 1. We can produce easily minified files for Javascript and CSS
 1. Simplified development
   
-  [BrowserSync](http://www.browsersync.io/) allow easily test in multiple browsers at once and provides Livereload to automatically refresh the page when files are changed
+  [BrowserSync](http://www.browsersync.io/) allow easily test in multiple browsers at once and provides Livereload functionality to automatically refresh the page when files are changed in the code editor.
 1. Bower support
 
   Can be installed and updated using [Bower](http://bower.io/search/?q=lindat-common)
