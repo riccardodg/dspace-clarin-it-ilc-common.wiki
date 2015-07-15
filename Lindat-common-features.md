@@ -17,9 +17,9 @@ body {
       box-sizing: inherit;
 }
   ```
-  The application have to only adjust to these.
+  The application has to only adjust to these.
 1. Low code duplication
-  1. By using LESS we can define variables and [mixins](http://lesscss.org/features/#mixins-feature). For example `createMenu` will help generate all classes for every menu item based just on configuration
+  1. By using LESS, we can define variables and [mixins](http://lesscss.org/features/#mixins-feature). For example `createMenu` will help generate all classes for every menu item based just on configuration
     ```.less
 // Generate css for menu items (see variables at the beginning of the file)
 .createMenu(@item:1) when (@item <= length(@menu-items)) {
@@ -50,7 +50,7 @@ body {
 
 1. Angular support (Piwik and Google Analytics now work out-of-box in Angular projects)
 
-## Disagvantages
+## Disadvantages
 
 1. Requires NodeJS and Gulp to build and develop
 
