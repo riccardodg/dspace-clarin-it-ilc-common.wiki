@@ -15,4 +15,5 @@ Service Setup
 - quest cluster
 - VM on a quest worker (root access)
   - OS, environment?
+- common header+footer
 - etc.
