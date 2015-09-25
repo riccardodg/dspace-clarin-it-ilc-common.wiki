@@ -2,6 +2,8 @@ LINDAT/Clarin Service Conditions
 --------------------------------
 We maintain highly available services and put emphasis on their stability, maintainability and support. Conditions below reflect that. It is also a matter of principle for LINDAT, as a publicly funded project, to provide Open Source software and support Open Access movement.
 
+This is what we require from a project to consider running it as a supported LINDAT/CLARIN Service:
+
 - Open Source Code
   - Clear [OSI-Approved License](http://opensource.org). If you need help choosing a license, you can use our [License Selector](http://ufal.github.io/lindat-license-selector/)
   - Public version control repository and bug/issue tracker. Github, Bitbucket, Launchpad, whatever you like.
