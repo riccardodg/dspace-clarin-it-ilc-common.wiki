@@ -14,7 +14,7 @@ This is what we require from a project to consider running it as a supported LIN
 - Graphical user interface
 
 
-Service Setup
+Service Setup (TODO)
 -------------
 - quest cluster
 - VM on a quest worker (root access)
