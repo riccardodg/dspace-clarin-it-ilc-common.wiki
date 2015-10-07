@@ -1,1 +1,1 @@
-Welcome to the lindat-common wiki!
+- [Service Development Guide](../Service-Development-Guide)
