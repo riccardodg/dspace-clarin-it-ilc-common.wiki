@@ -16,8 +16,8 @@ This is what we require from a project to consider running it as a supported LIN
 
 Service Setup (TODO)
 -------------
-- quest cluster
-- VM on a quest worker (root access)
+- the service tegs its own VM in the quest cluster (contact jozef@ufal)
+  - the developer gets toor access in the VM
   - OS, environment?
-- common header+footer
+- use LINDAT common header+footer: https://github.com/ufal/lindat-common/
 - etc.
