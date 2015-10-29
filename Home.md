@@ -1,1 +1,1 @@
-- [Service Development Guide](../Service-Development-Guide)
+- [Service Development Guide](../wiki/Service-Development-Guide)
