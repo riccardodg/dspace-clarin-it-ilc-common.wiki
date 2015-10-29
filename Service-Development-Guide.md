@@ -19,12 +19,12 @@ This is what we require from a project to consider running it as a supported LIN
 
 Service Setup
 -------------
-- the service must run on the quest cluster (contact `lindat-technical@ufal`)
-  - the service can have its own VM with root access in the quest cluster
+- the service must run on the quest cluster - contact `lindat-technical@ufal`
+  - the service can have its own VM with root access
 - use LINDAT common theme - https://github.com/ufal/lindat-common/
   - make sure it gets updated regularly e.g., using cron
 - create web page including documentation and send the link to `lindat-technical@ufal`
-  - we will make proxy from lindat.mff.cuni.cz
+  - we will make a proxy from lindat.mff.cuni.cz/services/XXX
 - fill out the following template in Czech and English and send it to `lindat-technical@ufal`
   - title, authors, description, logo, project url, service url, PID (handle) to repository record
   - see https://lindat.mff.cuni.cz/en/services
