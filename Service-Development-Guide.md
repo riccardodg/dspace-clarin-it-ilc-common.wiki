@@ -1,4 +1,4 @@
-LINDAT/Clarin Service Conditions
+LINDAT/CLARIN Service Conditions
 --------------------------------
 We maintain highly available services and put emphasis on their stability, maintainability and support. Conditions below reflect that. It is also a matter of principle for LINDAT, as a publicly funded project, to provide Open Source software and support Open Access movement.
 
@@ -8,10 +8,12 @@ This is what we require from a project to consider running it as a supported LIN
   - Clear [OSI-Approved License](http://opensource.org). If you need help choosing a license, you can use our [License Selector](http://ufal.github.io/lindat-license-selector/)
   - Public version control repository and bug/issue tracker. Github, Bitbucket, Launchpad, whatever you like.
 - Documentation
-- Sane code (our judgement)
+- Reasonable code quality (our judgement)
 - Responsive maintainer
-- REST API (or willingness to implement one with our help)
-- Graphical user interface
+- REST API (or willingness to implement one with our help) including documentation
+- Graphical user interface with [LINDAT common theme](github.com/ufal/lindat-common) header/footer
+- Software and the data used by the service should be individually deposited in a digital repository (e.g., https://lindat.mff.cuni.cz/repository/xmlui/)
+- (Optional) using other components from LINDAT common theme e.g., [RefBox](https://lindat.mff.cuni.cz/refbox/)
 
 
 Service Setup (TODO)
