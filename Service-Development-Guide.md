@@ -14,7 +14,7 @@ This is what we require from a project to consider running it as a supported LIN
 - Graphical user interface with [LINDAT common theme](github.com/ufal/lindat-common) header/footer
 - Software and the data used by the service should be individually deposited in a digital repository (e.g., https://lindat.mff.cuni.cz/repository/xmlui/)
 - (Optional) using other components from LINDAT common theme e.g., [RefBox](https://lindat.mff.cuni.cz/refbox/)
-- (Optional) authentication via academic federation (with our help)
+- (Optional) If your service needs authentication, login via academic federation (i.e. with user's home institution account) must be supported. We can help with this.
 
 
 Service Setup
