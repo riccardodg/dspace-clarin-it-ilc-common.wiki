@@ -33,7 +33,12 @@ CLARIN.ILC is the portal of the C-CENTER (aiming for B) hosted by ILC. Logos sho
 * copy footer*
 
 ##CSS
-Identify your new class with the prefix ilc. This name convention follows the rule of LINDAT 
+<p>Identify your new class with the prefix ilc. This name convention follows the rule of LINDAT.</p>
+ Use [this] (http://duri.me/) for rendering logos in base64.
+
+* Create class ilc-clarin-logo (logo pointing to the CLARIN.ILC portal)
+* Create class ilc-logo (logo pointing to ILC)
+* Create class ilc-clarin-it-logo (logo pointing to the CLARIN-IT portal)
 
 
 
