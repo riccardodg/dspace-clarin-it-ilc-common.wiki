@@ -1,1 +1,2 @@
 - [Service Development Guide](../wiki/Service-Development-Guide)
+- [Migrating Theme] (../wiki/Migrating-LINDAT-Common-Theme)
