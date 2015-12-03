@@ -13,7 +13,9 @@ CLARIN.ILC is the portal of the C-CENTER (aiming for B) hosted by ILC. Logos sho
 * a logo pointing to clarin.eu (ERIC)
 * a logo pointing to clarin-it.it (NATIONAL CONSORTIUM)
 * a logo pointing to clarin.ilc (LOCAL PORTAL)
-## Structure of the header
+
+##Structure of the header
+<p>This section describes changes to perform oh header*.htm</p>
 
 
 
