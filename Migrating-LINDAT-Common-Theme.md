@@ -21,6 +21,13 @@ CLARIN.ILC is the portal of the C-CENTER (aiming for B) hosted by ILC. Logos sho
 * Menu items order clarin-it, services, events, about, clarin.ilc, clarin.eu
 * Copy the menu content on header-service
 
+##Structure of the footer
+<p>This section describes changes to perform oh footer*.htm</p>
+* Edit footer.htm
+* Add the logos
+* Menu items order clarin-it, services, events, about, clarin.ilc, clarin.eu
+* Copy the menu content on header-service
+
 ##Create a it directory
 * mkdir it
 * copy header*
