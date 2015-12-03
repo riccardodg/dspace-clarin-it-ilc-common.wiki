@@ -1,4 +1,4 @@
-#HOW-TO migrate the LINDAT common theme to ILC
+#HOW-TO migrate the LINDAT common theme to CLARIN.ILC
 <p>This wiki helps in migrating LINDAT Common theme to ILC.</p>
 For license issues and other specific technical details related to LINDAT common theme, please see the [wiki] (https://github.com/riccardodg/dspace-clarin-it-ilc-common/wiki).
 
@@ -7,4 +7,13 @@ Perform the following tasks:
 * Fork the original [LINDAT common theme] (https://github.com/ufal/lindat-common.git);
 * Clone: git clone https://github.com/riccardodg/dspace-clarin-it-ilc-common.git --branch releases DIR_THEME
 where DIR_THEME is the value of the property lr.common.theme in local.properties file, as [here] (https://github.com/ufal/lindat-dspace/wiki).
+
+#How the menu(s) should look like
+CLARIN.ILC is the portal of the C-CENTER (aiming for B) hosted by ILC. Logos should reflect this relations:
+* a logo pointing to clarin.eu (ERIC)
+* a logo pointing to clarin-it.it (NATIONAL CONSORTIUM)
+* a logo pointing to clarin.ilc (LOCAL PORTAL)
+## Structure of the header
+
+
 
