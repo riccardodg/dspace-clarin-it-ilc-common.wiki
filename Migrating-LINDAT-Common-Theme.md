@@ -24,13 +24,16 @@ CLARIN.ILC is the portal of the C-CENTER (aiming for B) hosted by ILC. Logos sho
 ##Structure of the footer
 <p>This section describes changes to perform oh footer*.htm</p>
 * Edit footer.htm
-* Add the logos
-* Menu items order clarin-it, services, events, about, clarin.ilc, clarin.eu
-* Copy the menu content on header-service
+* Make substantial changes, upon agreement
+* Copy the menu content on footer-service
 
 ##Create a it directory
 * mkdir it
 * copy header*
+* copy footer*
+
+##CSS
+Identify your new class with the prefix ilc. This name convention follows the rule of LINDAT 
 
 
 
