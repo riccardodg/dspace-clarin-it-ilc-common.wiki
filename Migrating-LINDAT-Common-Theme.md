@@ -42,6 +42,7 @@ CLARIN.ILC is the portal of the C-CENTER (aiming for B) hosted by ILC. Logos sho
 
 ##IMAGES
 * Define the logos and call them as the CSS classes
+* Copy the new images under the main theme, usually dspace-xmlui/src/main/webapp/themes/UFAL/images/lindat
 
 
 
